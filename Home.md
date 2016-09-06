@@ -1,5 +1,10 @@
-Welcome to the backendMongo wiki!
+**Welcome to the backendMongo wiki!**
 
-See products sample
+## Dependencies
+To execute the test needs install global jasmine-node.
 
-http://localhost:3000/items?filter=iphone%20cover
+To start the app needs start mongo daemon (mongod).
+
+### See products info
+
+http://localhost:3000/items?asin=B0186FET66
